@@ -1,0 +1,7 @@
+{
+  "name": " Exam Revision",
+  "description": "A minimal, high-performance flashcard app for rapid learning. Features smooth flip animations, local progress tracking, and AI-powered deck generation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
